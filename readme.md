@@ -1,4 +1,10 @@
-# orderedmap
+# Archived
+# See https://github.com/Cyphrme/OrderedMap
+
+Previously:
+## orderedmap
+
+
 
 [![Build Status](https://travis-ci.com/iancoleman/orderedmap.svg)](https://travis-ci.com/iancoleman/orderedmap)
 
@@ -10,7 +16,7 @@ Can be JSON serialized / deserialized
 
 Forked from [Ian Coleman's orderedmap](https://github.com/iancoleman/orderedmap).
 
-# Usage
+### Usage
 
 ```go
 package main
@@ -64,18 +70,18 @@ func main() {
 }
 ```
 
-# Caveats
+### Caveats
 
 * OrderedMap only takes strings for the key, as per [the JSON spec](http://json.org/).
 * MarshalJSON does not HTML-escape `<`, `>`, or `&` by default, unlike encoding/json. Use `SetEscapeHTML(true)` to turn that on. `encoding/json.Marshal` will still escape the result; call `MarshalJSON` directly or use a `json.Encoder` with `SetEscapeHTML(false)`.
 
-# Tests
+### Tests
 
 ```
 go test
 ```
 
-# Alternatives
+### Alternatives
 
 None of the alternatives offer JSON serialization.
 
